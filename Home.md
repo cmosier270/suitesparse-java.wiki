@@ -1,1 +1,2 @@
-Welcome to the suitesparse-java wiki!
+### A Java wrapper around [SuiteSparse](http://suitesparse.com/) libraries ###
+
